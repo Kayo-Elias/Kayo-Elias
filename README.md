@@ -1,6 +1,6 @@
 ### Kayo Elias
 
-**Back-End Developer · C# / .NET** — João Pessoa, PB  
+**Desenvolvedor Back-End · C# / .NET**
 Desenvolvendo APIs RESTful e sistemas back-end com foco em código limpo e boas práticas no ecossistema .NET.
 
 **Stack:** `C#` · `.NET` · `ASP.NET` · `Entity Framework` · `SQL Server` · `JWT` · `Git`
